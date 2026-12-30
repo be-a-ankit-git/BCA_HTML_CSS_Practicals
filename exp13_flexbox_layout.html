@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 13 - Responsive Flexbox Layout</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; padding: 20px; background: #eef2f5; }
+        h1 { text-align: center; margin-bottom: 20px; color: #222; }
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .flex-item {
+            background-color: #1f4e78;
+            color: white;
+            padding: 30px;
+            flex: 1 1 250px;
+            max-width: 350px;
+            border-radius: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Responsive CSS Flexbox Layout</h1>
+    <div class="flex-container">
+        <div class="flex-item">
+            <h2>Card 1</h2>
+            <p>Resizes automatically on smaller screens.</p>
+        </div>
+        <div class="flex-item">
+            <h2>Card 2</h2>
+            <p>Built with flex-wrap and gap properties.</p>
+        </div>
+        <div class="flex-item">
+            <h2>Card 3</h2>
+            <p>Works across mobile, tablet, and desktop.</p>
+        </div>
+    </div>
+</body>
+</html>

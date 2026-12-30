@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 10 - Contact Form</title>
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <form action="#" method="post">
+        <label for="name">Your Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label>Inquiry Type:</label><br>
+        <input type="radio" id="general" name="inquiry" value="General" checked>
+        <label for="general">General Query</label><br>
+        <input type="radio" id="support" name="inquiry" value="Support">
+        <label for="support">Technical Support</label><br>
+        <input type="radio" id="feedback" name="inquiry" value="Feedback">
+        <label for="feedback">Feedback</label><br><br>
+
+        <label>Preferred Contact Method:</label><br>
+        <input type="checkbox" id="cb_email" name="contact_method" value="Email">
+        <label for="cb_email">Email</label>
+        <input type="checkbox" id="cb_phone" name="contact_method" value="Phone">
+        <label for="cb_phone">Phone</label><br><br>
+
+        <label for="msg">Message:</label><br>
+        <textarea id="msg" name="msg" rows="4" cols="40" placeholder="Write your message here..."></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

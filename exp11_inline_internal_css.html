@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 11 - Inline and Internal CSS</title>
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 20px;
+        }
+        h1 {
+            color: #1f4e78;
+            border-bottom: 2px solid #1f4e78;
+            padding-bottom: 5px;
+        }
+        .card {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            max-width: 500px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Inline and Internal CSS Demo</h1>
+    <div class="card">
+        <p>This paragraph and card container are styled using <b>Internal CSS</b> inside the &lt;style&gt; tag.</p>
+        <!-- Inline CSS -->
+        <p style="color: crimson; font-weight: bold; font-size: 18px;">
+            This paragraph is styled using Inline CSS (style attribute).
+        </p>
+    </div>
+</body>
+</html>

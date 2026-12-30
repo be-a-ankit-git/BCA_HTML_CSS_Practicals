@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 4 - Image with Alignment</title>
+    <style>
+        .img-left { float: left; margin-right: 15px; margin-bottom: 10px; }
+        .img-right { float: right; margin-left: 15px; margin-bottom: 10px; }
+        .img-center { display: block; margin: 15px auto; }
+        .clearfix::after { content: ""; display: table; clear: both; }
+    </style>
+</head>
+<body>
+    <h1>Image Insertion and Alignment</h1>
+
+    <div class="clearfix">
+        <h3>Left Aligned Image</h3>
+        <img src="https://via.placeholder.com/150/0077cc/ffffff?text=Left" alt="Left Aligned Sample" class="img-left" width="150" height="150">
+        <p>This image is aligned to the left side of the container. Text wraps neatly around the right side of the image.</p>
+    </div>
+
+    <hr>
+
+    <div class="clearfix">
+        <h3>Right Aligned Image</h3>
+        <img src="https://via.placeholder.com/150/cc3300/ffffff?text=Right" alt="Right Aligned Sample" class="img-right" width="150" height="150">
+        <p>This image is aligned to the right side of the container. Text wraps neatly around the left side of the image.</p>
+    </div>
+
+    <hr>
+
+    <div>
+        <h3 style="text-align: center;">Center Aligned Image</h3>
+        <img src="https://via.placeholder.com/200/228833/ffffff?text=Center" alt="Center Aligned Sample" class="img-center" width="200" height="200">
+        <p style="text-align: center;">This image is centered horizontally on the webpage.</p>
+    </div>
+</body>
+</html>
